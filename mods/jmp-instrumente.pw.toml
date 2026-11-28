@@ -1,0 +1,8 @@
+name = "JMP Instrumente"
+filename = "jmp_instrumente-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Marv0407/jmp-instrumente/releases/download/v1.0.0/jmp_instrumente-1.0.0.jar"
+hash-format = "sha512"
+hash = "29ec7906defdacb1a912484bccc0a66607fa8561224620e3358bff2c7dd41f99c65c2d6a50ff3d8afbc60f0e5a6b77805d4e594a522229a922c009cdc99c589e"

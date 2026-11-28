@@ -16787,6 +16787,11 @@ hash = "4a5ea596148af390e53eaa5225a5569f15cda6ace0c51edf9c6b175cf6030322"
 metafile = true
 
 [[files]]
+file = "mods/jmp-instrumente.pw.toml"
+hash = "1366debdf5d3b30ae0983afdb4be4e610e1f14b5da579bbecec22ed6765dd346"
+metafile = true
+
+[[files]]
 file = "mods/jonns-trophies.pw.toml"
 hash = "43756e367b6c72515df02f6f4c630fbc488aa4bd53e25ee27cd6ff2061becfe7"
 metafile = true
