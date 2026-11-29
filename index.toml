@@ -16282,6 +16282,11 @@ hash = "e2271f01117b2e3469832199b0830aacd678be821b4a4121fadd1805e0256195"
 metafile = true
 
 [[files]]
+file = "mods/emojiful.pw.toml"
+hash = "c94b440c43ce1028a25972ba6c97161efc31a920284e949f35f07e9a00eb0893"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "f9e6dd1d85322833d9d3440446e569340ef52e23a5ce2149ddedec1c49b24efc"
 metafile = true
