@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "E2AA2F312B372611"
+	loot_size: 1
+	order_index: 907
+	rewards: [
+		{
+			id: "4C31EE0539023FCB"
+			item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+			weight: 1.0f
+		}
+		{
+			id: "1CAA6D402771B7FF"
+			item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
+			weight: 1.0f
+		}
+		{
+			id: "0A8B8A789A7293DB"
+			item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
+			weight: 1.0f
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "E3FB821D0FD23C32"
+	loot_size: 2
+	order_index: 901
+	rewards: [
+		{
+			id: "6469363DD5FC2251"
+			item: { count: 32, id: "create:andesite_alloy" }
+			weight: 10.0f
+		}
+		{
+			id: "1EDCF99A1E125E00"
+			item: { count: 16, id: "create:cogwheel" }
+			weight: 8.0f
+		}
+		{
+			id: "5093FB11D98EFA2D"
+			item: { count: 32, id: "create:shaft" }
+			weight: 8.0f
+		}
+		{
+			id: "3285329FC8630A98"
+			item: { count: 8, id: "create:large_cogwheel" }
+			weight: 6.0f
+		}
+		{
+			id: "1C54FABFACE828DE"
+			item: { count: 8, id: "create:belt_connector" }
+			weight: 6.0f
+		}
+		{
+			id: "1147C8FE50B312D8"
+			item: { count: 16, id: "create:zinc_ingot" }
+			weight: 6.0f
+		}
+	]
+}

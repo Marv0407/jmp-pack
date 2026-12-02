@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "6F31CD426D80030B"
+	loot_size: 1
+	order_index: 908
+	rewards: [
+		{
+			id: "C376C6B54EF6334F"
+			item: { count: 1, id: "mekanism:jetpack" }
+			weight: 1.0f
+		}
+		{
+			id: "731D52EA7C92439C"
+			item: { count: 1, id: "ad_astra:oxygen_distributor" }
+			weight: 1.0f
+		}
+		{
+			id: "054D44D1F7EB0792"
+			item: { count: 4, id: "numismatics:cog" }
+			weight: 1.0f
+		}
+	]
+}

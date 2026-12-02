@@ -1,0 +1,40 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "8D4C9FAB2301CA19"
+	loot_size: 2
+	order_index: 903
+	rewards: [
+		{
+			id: "6B030ABA95E17B26"
+			item: { count: 16, id: "tfmg:steel_ingot" }
+			weight: 8.0f
+		}
+		{
+			id: "CFF3FC36B21A74A7"
+			item: { count: 32, id: "tfmg:coal_coke" }
+			weight: 8.0f
+		}
+		{
+			id: "A098085E1C005803"
+			item: { count: 16, id: "tfmg:lead_ingot" }
+			weight: 6.0f
+		}
+		{
+			id: "C6C2CFF8908F2B4F"
+			item: { count: 16, id: "tfmg:steel_pipe" }
+			weight: 6.0f
+		}
+		{
+			id: "D2839309E78F9BB6"
+			item: { count: 8, id: "tfmg:nickel_ingot" }
+			weight: 4.0f
+		}
+		{
+			id: "C7114C3D75EB7F13"
+			item: { count: 4, id: "create:precision_mechanism" }
+			weight: 4.0f
+		}
+	]
+}

@@ -1,122 +1,218 @@
 {
-	quest.0ECCA5648A90E9AA.title: "Die Zeitalter"
-	quest.0ECCA5648A90E9AA.quest_subtitle: "Zeitalter I: Anfänge"
-	quest.0ECCA5648A90E9AA.quest_desc: ["Dieses Kapitel ist ein roter Faden durch das Pack, angelehnt an SevTech. Gesperrt wird nichts: Du kannst jederzeit vorgreifen. Jede Stufe zeigt, was als Nächstes sinnvoll ist, und zahlt Münzen aus."]
-	quest.E30D0996F31CBEF2.title: "Feuer und Erz"
-	quest.E30D0996F31CBEF2.quest_subtitle: "Zeitalter I: Anfänge"
+	quest.0ECCA5648A90E9AA.quest_desc: ["Dieses Kapitel ist ein roter Faden durch das Pack, angelehnt an SevTech. Jede Zeile ist ein Zeitalter, das große Zahnrad links ist der Meilenstein.", "Gesperrt wird nichts: Du kannst jederzeit vorgreifen. Rauten sind optional, Kreise bilden den Hauptpfad. Gegenstände werden nur vorgezeigt, nicht abgegeben. Jede Stufe zahlt Münzen aus, Meilensteine geben zusätzlich eine Kiste."]
+	quest.0ECCA5648A90E9AA.quest_subtitle: "Meilenstein"
+	quest.0ECCA5648A90E9AA.title: "Zeitalter I: Anfänge"
+	quest.184B2B63A1CE80CE.quest_desc: ["Überlebe die erste Nacht und wehre dich. Erledige je einen Zombie, ein Skelett und eine Spinne."]
+	quest.184B2B63A1CE80CE.quest_subtitle: "Hauptpfad"
+	quest.184B2B63A1CE80CE.title: "Die erste Nacht"
 	quest.E30D0996F31CBEF2.quest_desc: ["Ein Hochofen schmilzt Erze doppelt so schnell. Erz verdoppeln geht später mit Create (Brecher und Waschen)."]
+	quest.E30D0996F31CBEF2.quest_subtitle: "Hauptpfad"
+	quest.E30D0996F31CBEF2.title: "Feuer und Erz"
+	quest.A6367226DBE3B9F0.quest_desc: ["Ein Rucksack aus Sophisticated Backpacks. Mit Upgrades wird er zum Werkzeug, eines darfst du dir aussuchen."]
+	quest.A6367226DBE3B9F0.quest_subtitle: "Hauptpfad"
 	quest.A6367226DBE3B9F0.title: "Platz schaffen"
-	quest.A6367226DBE3B9F0.quest_subtitle: "Zeitalter I: Anfänge"
-	quest.A6367226DBE3B9F0.quest_desc: ["Ein Rucksack aus Sophisticated Backpacks. Upgrades (Magnet, Auffüllen, Sortieren) machen ihn später zum Werkzeug."]
-	quest.2F0FB3BF6DD2B846.title: "Andesitlegierung"
-	quest.2F0FB3BF6DD2B846.quest_subtitle: "Zeitalter II: Zahnräder"
-	quest.2F0FB3BF6DD2B846.quest_desc: ["Der Einstieg in Create. Andesit und Eisennuggets ergeben die Legierung, aus der fast alle frühen Bauteile bestehen. Im Spiel hilft das Ponder-Menü (W über einem Item halten)."]
+	quest.47C5176AB65D0D4B.quest_desc: ["Finde ein Dorf. Händler tauschen Smaragde gegen nützliche Dinge, und Easy Villagers macht sie transportabel."]
+	quest.47C5176AB65D0D4B.quest_subtitle: "Optional"
+	quest.47C5176AB65D0D4B.title: "Nachbarn"
+	quest.117596B0605C638F.quest_desc: ["Besuche eine Wüste, einen Dschungel und eine Taiga. In der Wüste stehen Pyramiden, an denen später Öl sprudelt."]
+	quest.117596B0605C638F.quest_subtitle: "Optional"
+	quest.117596B0605C638F.title: "Weltenbummler"
+	quest.57446F5E5441CA6D.quest_desc: ["Züchte zwei Tiere. Eine eigene Farm spart später viel Zeit."]
+	quest.57446F5E5441CA6D.quest_subtitle: "Optional"
+	quest.57446F5E5441CA6D.title: "Viehzucht"
+	quest.A512292692D02A86.quest_desc: ["Farmer's Delight bringt Kochtopf und viele Gerichte. Abwechslung beim Essen gibt mehr Herzen (Spice of Life: ab 25 verschiedenen großen Gerichten)."]
+	quest.A512292692D02A86.quest_subtitle: "Optional"
+	quest.A512292692D02A86.title: "Küche"
+	quest.386C05E5712DF07E.quest_desc: ["Create ist das Rückgrat dieses Packs. Ab jetzt drehen sich die Dinge von allein. Halte W über einem Create-Item, um das Ponder-Menü zu öffnen."]
+	quest.386C05E5712DF07E.quest_subtitle: "Meilenstein"
+	quest.386C05E5712DF07E.title: "Zeitalter II: Zahnräder"
+	quest.E27643B00C1C4530.quest_desc: ["Ein Wasserrad liefert die erste Rotationskraft. Windmühlen kommen dazu, sobald du Segel hast."]
+	quest.E27643B00C1C4530.quest_subtitle: "Hauptpfad"
 	quest.E27643B00C1C4530.title: "Rotation"
-	quest.E27643B00C1C4530.quest_subtitle: "Zeitalter II: Zahnräder"
-	quest.E27643B00C1C4530.quest_desc: ["Ein Wasserrad liefert die erste Rotationskraft. Später: Windmühlen und Dampfmaschinen."]
-	quest.0F0BDB1BD805AC16.title: "Mechanische Presse"
-	quest.0F0BDB1BD805AC16.quest_subtitle: "Zeitalter II: Zahnräder"
 	quest.0F0BDB1BD805AC16.quest_desc: ["Presst Bleche, die für viele Rezepte nötig sind. Mit einem Fließband davor läuft sie automatisch."]
-	quest.BB5121C44067C7B8.title: "Messing"
-	quest.BB5121C44067C7B8.quest_subtitle: "Zeitalter II: Zahnräder"
+	quest.0F0BDB1BD805AC16.quest_subtitle: "Hauptpfad"
+	quest.0F0BDB1BD805AC16.title: "Mechanische Presse"
+	quest.F721E6784EBBBF71.quest_desc: ["Brechräder zerkleinern Erz zu Brocken, ein Lüfter über Wasser wäscht sie. Aus einem Erz werden so fast zwei Barren."]
+	quest.F721E6784EBBBF71.quest_subtitle: "Hauptpfad"
+	quest.F721E6784EBBBF71.title: "Erz verdoppeln"
 	quest.BB5121C44067C7B8.quest_desc: ["Kupfer und Zink im mechanischen Mischer, auf einem beheizten Becken. Messing ist das Tor zur zweiten Create-Stufe."]
-	quest.04E122DFA6D52DBB.title: "Präzisionsmechanismus"
-	quest.04E122DFA6D52DBB.quest_subtitle: "Zeitalter II: Zahnräder"
+	quest.BB5121C44067C7B8.quest_subtitle: "Hauptpfad"
+	quest.BB5121C44067C7B8.title: "Messing"
 	quest.04E122DFA6D52DBB.quest_desc: ["Ein Sequenzrezept mit mehreren Schritten. Wird für Bankkarte, Terminals und viele Maschinen gebraucht."]
-	quest.D61DDA85D917DB62.title: "Dampfmaschine"
-	quest.D61DDA85D917DB62.quest_subtitle: "Zeitalter III: Dampf und Schiene"
-	quest.D61DDA85D917DB62.quest_desc: ["Ein Blaze Burner unter einem Kessel aus Tanks treibt Dampfmaschinen an. Viel mehr Leistung als Wasserräder."]
-	quest.9A297B65243F0E7D.title: "Eisenbahn"
-	quest.9A297B65243F0E7D.quest_subtitle: "Zeitalter III: Dampf und Schiene"
-	quest.9A297B65243F0E7D.quest_desc: ["Mit Gleisen und Bahnhöfen verbindest du Basen und Abbaugebiete. Züge fahren nach Fahrplan, auch ohne Spieler."]
-	quest.C366C663208BEB05.title: "Create: Connected"
-	quest.C366C663208BEB05.quest_subtitle: "Zeitalter III: Dampf und Schiene"
+	quest.04E122DFA6D52DBB.quest_subtitle: "Hauptpfad"
+	quest.04E122DFA6D52DBB.title: "Präzisionsmechanismus"
+	quest.ED014A8C38A88C6E.quest_desc: ["Die Ingenieursbrille zeigt Spannung, Drehzahl und Füllstände. Mit dem Schraubenschlüssel drehst und baust du Teile ab."]
+	quest.ED014A8C38A88C6E.quest_subtitle: "Optional"
+	quest.ED014A8C38A88C6E.title: "Durchblick"
+	quest.B106CE51ACAA1B42.quest_desc: ["Ein Item-Tresor fasst viel und lässt sich beliebig vergrößern."]
+	quest.B106CE51ACAA1B42.quest_subtitle: "Optional"
+	quest.B106CE51ACAA1B42.title: "Ordnung"
 	quest.C366C663208BEB05.quest_desc: ["Connected ergänzt Create um viele Bauteile. Die kinetische Brücke überträgt Rotation ohne Wellen."]
-	quest.F693903077A2BC97.title: "Koks"
-	quest.F693903077A2BC97.quest_subtitle: "Zeitalter IV: Industrie"
-	quest.F693903077A2BC97.quest_desc: ["Der Koksofen aus The Factory Must Grow (TFMG) macht aus Kohle Koks. Den braucht der Hochofen für Stahl."]
+	quest.C366C663208BEB05.quest_subtitle: "Optional"
+	quest.C366C663208BEB05.title: "Create: Connected"
+	quest.E9FFBF0469A015E1.quest_desc: ["Für richtige Leistung brauchst du Hitze. Den leeren Blaze Burner kannst du schon früh bauen, die Lohe dafür fängst du im Nether. Danach verbinden Züge deine Basen."]
+	quest.E9FFBF0469A015E1.quest_subtitle: "Meilenstein"
+	quest.E9FFBF0469A015E1.title: "Zeitalter III: Dampf und Schiene"
+	quest.79079A54DC061A15.quest_desc: ["Lohen leben in Netherfestungen. Rechtsklick mit einem leeren Blaze Burner fängt eine ein."]
+	quest.79079A54DC061A15.quest_subtitle: "Hauptpfad"
+	quest.79079A54DC061A15.title: "Feuergeister"
+	quest.D61DDA85D917DB62.quest_desc: ["Ein Blaze Burner unter einem Kessel aus Tanks treibt Dampfmaschinen an. Viel mehr Leistung als Wasserräder."]
+	quest.D61DDA85D917DB62.quest_subtitle: "Hauptpfad"
+	quest.D61DDA85D917DB62.title: "Dampfmaschine"
+	quest.9A297B65243F0E7D.quest_desc: ["Mit Gleisen und Bahnhöfen verbindest du Basen und Abbaugebiete. Züge fahren nach Fahrplan, auch ohne Spieler."]
+	quest.9A297B65243F0E7D.quest_subtitle: "Hauptpfad"
+	quest.9A297B65243F0E7D.title: "Eisenbahn"
+	quest.05F909EB05600540.quest_desc: ["Mechanische Handwerker bauen große Rezepte automatisch. Der Schritt von der Werkstatt zur Fabrik."]
+	quest.05F909EB05600540.quest_subtitle: "Hauptpfad"
+	quest.05F909EB05600540.title: "Mechanisches Handwerk"
+	quest.D5FBB48B1C7D734B.quest_desc: ["Die Schemakanone baut Pläne automatisch nach. Perfekt für Bahnhöfe und Gebäude, die mehrfach gebraucht werden."]
+	quest.D5FBB48B1C7D734B.quest_subtitle: "Optional"
+	quest.D5FBB48B1C7D734B.title: "Bauplan"
+	quest.D839BE7DD6E21BBA.quest_desc: ["The Factory Must Grow (TFMG) bringt Stahl, Öl und Motoren. Ölvorkommen liegen tief unter der Overworld, Ölquellen sprudeln an Wüstentempeln.", "Liegt das Öl weit weg, holt ein Zug mit Tankwagen es nach Hause."]
+	quest.D839BE7DD6E21BBA.quest_subtitle: "Meilenstein"
+	quest.D839BE7DD6E21BBA.title: "Zeitalter IV: Industrie"
+	quest.170F8D87029A90EA.quest_desc: ["Koks aus dem Koksofen und Eisen im TFMG-Hochofen ergeben Stahl, die Grundlage der Industrie."]
+	quest.170F8D87029A90EA.quest_subtitle: "Hauptpfad"
 	quest.170F8D87029A90EA.title: "Stahl"
-	quest.170F8D87029A90EA.quest_subtitle: "Zeitalter IV: Industrie"
-	quest.170F8D87029A90EA.quest_desc: ["Stahl aus dem TFMG-Hochofen ist die Grundlage der Industrie: Pumpen, Raffinerie und Motoren."]
+	quest.04AAC3D076659324.quest_desc: ["Ölvorkommen liegen tief unter der Overworld. Wenn du eines freilegst, schau es dir genau an. Ölquellen an der Oberfläche gibt es nur in Biomen mit Wüstentempeln."]
+	quest.04AAC3D076659324.quest_subtitle: "Hauptpfad"
+	quest.04AAC3D076659324.title: "Ölsuche"
+	quest.F934E0AB0A7922A4.quest_desc: ["Die Pumpe steht über einem Ölvorkommen und braucht Rotation."]
+	quest.F934E0AB0A7922A4.quest_subtitle: "Hauptpfad"
 	quest.F934E0AB0A7922A4.title: "Ölförderung"
-	quest.F934E0AB0A7922A4.quest_subtitle: "Zeitalter IV: Industrie"
-	quest.F934E0AB0A7922A4.quest_desc: ["Öl liegt tief im Boden der Overworld (Ölvorkommen) und an Wüstentempeln (Ölquellen). Die Pumpe setzt du über ein Vorkommen. Manchmal liegt es weit weg, dann bringt ein Zug mit Tankwagen das Öl nach Hause."]
-	quest.08C827091D4CFD24.title: "Rohöl"
-	quest.08C827091D4CFD24.quest_subtitle: "Zeitalter IV: Industrie"
-	quest.08C827091D4CFD24.quest_desc: ["Fülle einen Eimer mit Rohöl."]
-	quest.9D3F50E5AFB0C82C.title: "Raffinerie"
-	quest.9D3F50E5AFB0C82C.quest_subtitle: "Zeitalter IV: Industrie"
 	quest.9D3F50E5AFB0C82C.quest_desc: ["Die Destillationskolonne trennt Rohöl in Benzin, Diesel, Kerosin und mehr."]
+	quest.9D3F50E5AFB0C82C.quest_subtitle: "Hauptpfad"
+	quest.9D3F50E5AFB0C82C.title: "Raffinerie"
+	quest.2881EB5739E8BD34.quest_desc: ["Benzin und Diesel treiben Motoren an, die viel Rotation liefern."]
+	quest.2881EB5739E8BD34.quest_subtitle: "Hauptpfad"
 	quest.2881EB5739E8BD34.title: "Treibstoff"
-	quest.2881EB5739E8BD34.quest_subtitle: "Zeitalter IV: Industrie"
-	quest.2881EB5739E8BD34.quest_desc: ["Benzin treibt Motoren an, die viel Rotation liefern."]
+	quest.59CB752DC3F01914.quest_desc: ["Ein Motor aus Zylindern, gesteuert per Motorsteuerung. Mehr Zylinder, mehr Leistung."]
+	quest.59CB752DC3F01914.quest_subtitle: "Hauptpfad"
+	quest.59CB752DC3F01914.title: "Verbrennungsmotor"
+	quest.EFE2D93C618E4670.quest_desc: ["Kunststoff aus der Raffinerie wird für Elektronik und Leiterplatten gebraucht."]
+	quest.EFE2D93C618E4670.quest_subtitle: "Hauptpfad"
 	quest.EFE2D93C618E4670.title: "Kunststoff"
-	quest.EFE2D93C618E4670.quest_subtitle: "Zeitalter IV: Industrie"
-	quest.EFE2D93C618E4670.quest_desc: ["Kunststoff aus der Raffinerie wird für Elektronik und spätere TFMG-Bauteile gebraucht."]
-	quest.DAE4D8AE8CB0273F.title: "Generatorspule"
-	quest.DAE4D8AE8CB0273F.quest_subtitle: "Zeitalter V: Elektrizität"
-	quest.DAE4D8AE8CB0273F.quest_desc: ["Create: New Age wandelt Rotation in Strom (FE) um und umgekehrt. Die Spule ist das Herzstück des Generators."]
-	quest.4AED69EADDC294C3.title: "Elektromotor"
-	quest.4AED69EADDC294C3.quest_subtitle: "Zeitalter V: Elektrizität"
+	quest.5F9868E72338B0AB.quest_desc: ["TFMG bringt Blei, Nickel und Lithium. Sie liegen nur in neu erzeugten Gebieten."]
+	quest.5F9868E72338B0AB.quest_subtitle: "Optional"
+	quest.5F9868E72338B0AB.title: "Neue Metalle"
+	quest.6362A6888E4CE85C.quest_desc: ["In Biomen mit Wüstentempeln sprudelt Öl an der Oberfläche. Leichter zu fördern, aber oft weit weg: ein Fall für den Tankzug."]
+	quest.6362A6888E4CE85C.quest_subtitle: "Optional"
+	quest.6362A6888E4CE85C.title: "Ölquelle"
+	quest.573A13E97C3A9928.quest_desc: ["Aus Kunststoff, Kupferdraht und Widerständen entstehen Leiterplatten."]
+	quest.573A13E97C3A9928.quest_subtitle: "Optional"
+	quest.573A13E97C3A9928.title: "Elektronik"
+	quest.17C34867E38E70EA.quest_desc: ["Strom (FE) öffnet den Großteil von ATM: Mekanism, Applied Energistics und viele Maschinen.", "Den ersten Strom erzeugst du mit Create: New Age aus Rotation. Andere Wege (Solar, Powah) zählen genauso."]
+	quest.17C34867E38E70EA.quest_subtitle: "Meilenstein"
+	quest.17C34867E38E70EA.title: "Zeitalter V: Elektrizität"
 	quest.4AED69EADDC294C3.quest_desc: ["Der Motor macht aus Strom wieder Rotation, auch weit weg vom Generator."]
+	quest.4AED69EADDC294C3.quest_subtitle: "Hauptpfad"
+	quest.4AED69EADDC294C3.title: "Elektromotor"
+	quest.7BD25120BD31EBCF.quest_desc: ["Ein Energiewürfel puffert Strom für Zeiten, in denen die Maschinen mehr ziehen als erzeugt wird."]
+	quest.7BD25120BD31EBCF.quest_subtitle: "Hauptpfad"
+	quest.7BD25120BD31EBCF.title: "Energiespeicher"
+	quest.25494D170088C1B7.quest_desc: ["Der Metallurgic Infuser ist der Einstieg. Mit Anreicherungskammer und Co. wird aus einem Erz bis zu fünffach Metall."]
+	quest.25494D170088C1B7.quest_subtitle: "Hauptpfad"
 	quest.25494D170088C1B7.title: "Mekanism"
-	quest.25494D170088C1B7.quest_subtitle: "Zeitalter V: Elektrizität"
-	quest.25494D170088C1B7.quest_desc: ["Mit Strom läuft auch Mekanism. Der Metallurgic Infuser ist der Einstieg und erschließt Erzverarbeitung bis zum Fünffachen."]
+	quest.63BFE8FA9578E0A0.quest_desc: ["Ein ME-Controller, ein Laufwerk und eine erste Speicherzelle. Spätestens jetzt lohnt sich Ordnung."]
+	quest.63BFE8FA9578E0A0.quest_subtitle: "Hauptpfad"
 	quest.63BFE8FA9578E0A0.title: "Applied Energistics"
-	quest.63BFE8FA9578E0A0.quest_subtitle: "Zeitalter V: Elektrizität"
-	quest.63BFE8FA9578E0A0.quest_desc: ["Ein ME-Controller ist das Herz eines digitalen Lagers. Spätestens jetzt lohnt sich Ordnung."]
-	quest.59FA563A3D090E01.title: "Kernkraft"
-	quest.59FA563A3D090E01.quest_subtitle: "Zeitalter V: Elektrizität"
 	quest.59FA563A3D090E01.quest_desc: ["Thorium aus der Overworld wird zu Brennstäben für den New-Age-Reaktor. Vorsicht beim Aufbau, Wiki und Ponder lesen."]
-	quest.0487DBEAB56D6F77.title: "Levitite"
-	quest.0487DBEAB56D6F77.quest_subtitle: "Zeitalter VI: Die Lüfte"
-	quest.0487DBEAB56D6F77.quest_desc: ["Create Aeronautics: Levitite hebt Konstruktionen in die Luft."]
+	quest.59FA563A3D090E01.quest_subtitle: "Hauptpfad"
+	quest.59FA563A3D090E01.title: "Kernkraft"
+	quest.72CC30CFD938E0A9.quest_desc: ["Der Digital Miner baut Erze im großen Umkreis ab, am besten in der Mining-Dimension."]
+	quest.72CC30CFD938E0A9.quest_subtitle: "Optional"
+	quest.72CC30CFD938E0A9.title: "Digitaler Bergbau"
+	quest.AE5DFF67CE68724F.quest_desc: ["Create Aeronautics macht aus Bauwerken Luftschiffe. Die Physik übernimmt Sable: Gewicht, Auftrieb und Schwerpunkt zählen. Erst klein testen, dann groß bauen."]
+	quest.AE5DFF67CE68724F.quest_subtitle: "Meilenstein"
+	quest.AE5DFF67CE68724F.title: "Zeitalter VI: Die Lüfte"
+	quest.D329EA6F95426DE2.quest_desc: ["Ein Propellerlager mit Propeller bewegt das Luftschiff."]
+	quest.D329EA6F95426DE2.quest_subtitle: "Hauptpfad"
 	quest.D329EA6F95426DE2.title: "Antrieb"
-	quest.D329EA6F95426DE2.quest_subtitle: "Zeitalter VI: Die Lüfte"
-	quest.D329EA6F95426DE2.quest_desc: ["Ein Propellerlager bewegt das Luftschiff. Die Physik übernimmt Sable, Gewicht und Schwerpunkt zählen."]
+	quest.5691D0C6E2E6CC07.quest_desc: ["Der Physik-Assembler macht aus einem Bauwerk ein bewegliches Fahrzeug."]
+	quest.5691D0C6E2E6CC07.quest_subtitle: "Hauptpfad"
 	quest.5691D0C6E2E6CC07.title: "Abheben"
-	quest.5691D0C6E2E6CC07.quest_subtitle: "Zeitalter VI: Die Lüfte"
-	quest.5691D0C6E2E6CC07.quest_desc: ["Der Physik-Assembler macht aus einem Bauwerk ein bewegliches Fahrzeug. Erst klein testen, dann groß bauen."]
-	quest.BE2055477F39A351.title: "NASA-Werkbank"
-	quest.BE2055477F39A351.quest_subtitle: "Zeitalter VII: Raumfahrt"
-	quest.BE2055477F39A351.quest_desc: ["Ad Astra bringt Raketen und Planeten. An der NASA-Werkbank entsteht die erste Rakete."]
+	quest.EA7A278FDB65ECBA.quest_desc: ["Navigationstisch und Fliegerbrille. Jetzt kann die Reise losgehen."]
+	quest.EA7A278FDB65ECBA.quest_subtitle: "Hauptpfad"
+	quest.EA7A278FDB65ECBA.title: "Kapitän"
+	quest.EAB092830AF176E6.quest_desc: ["Hüllen und ein regelbarer Brenner bauen einen Ballon, die sanfte Alternative zu Levitite."]
+	quest.EAB092830AF176E6.quest_subtitle: "Optional"
+	quest.EAB092830AF176E6.title: "Heißluft"
+	quest.1B619BEAB049EDAB.quest_desc: ["Reifen und Radaufhängungen aus Offroad bauen Fahrzeuge für den Boden."]
+	quest.1B619BEAB049EDAB.quest_subtitle: "Optional"
+	quest.1B619BEAB049EDAB.title: "Bodenhaftung"
+	quest.2934E230C90382D5.quest_desc: ["Ad Astra bringt Raketen und Planeten. Rohöl aus TFMG wird in der Treibstoffraffinerie zu Raketentreibstoff, Sauerstoff macht der Oxygen Loader aus Wasser. Raketenstufen: 1 Mond, 2 Mars, 3 Venus und Merkur, 4 Glacio."]
+	quest.2934E230C90382D5.quest_subtitle: "Meilenstein"
+	quest.2934E230C90382D5.title: "Zeitalter VII: Raumfahrt"
+	quest.A7D2E83CF3372EB7.quest_desc: ["Helm, Anzug und ein Sauerstoff-Lader. Prüfe den Füllstand vor jedem Start."]
+	quest.A7D2E83CF3372EB7.quest_subtitle: "Hauptpfad"
+	quest.A7D2E83CF3372EB7.title: "Raumanzug"
+	quest.30B6A836DD9E622B.quest_desc: ["Rakete, Startrampe und eine Treibstoffraffinerie. Ziel: der Mond."]
+	quest.30B6A836DD9E622B.quest_subtitle: "Hauptpfad"
 	quest.30B6A836DD9E622B.title: "Rakete Stufe 1"
-	quest.30B6A836DD9E622B.quest_subtitle: "Zeitalter VII: Raumfahrt"
-	quest.30B6A836DD9E622B.quest_desc: ["Treibstoff aus der Raffinerie, Sauerstoff nicht vergessen. Ziel: der Mond."]
+	quest.075C91BC0A988061.quest_desc: ["Betritt den Mond. Dort liegt Desh, und angeblich gibt es Käse."]
+	quest.075C91BC0A988061.quest_subtitle: "Hauptpfad"
+	quest.075C91BC0A988061.title: "Der Mond"
+	quest.A753255DC3A1288E.quest_desc: ["Desh vom Mond wird zur Rakete der Stufe 2. Sie fliegt bis zum Mars."]
+	quest.A753255DC3A1288E.quest_subtitle: "Hauptpfad"
 	quest.A753255DC3A1288E.title: "Desh"
-	quest.A753255DC3A1288E.quest_subtitle: "Zeitalter VII: Raumfahrt"
-	quest.A753255DC3A1288E.quest_desc: ["Desh gibt es auf dem Mond. Daraus wird die Rakete der Stufe 2."]
-	quest.021BF76EC24D5037.title: "Ostrum"
-	quest.021BF76EC24D5037.quest_subtitle: "Zeitalter VII: Raumfahrt"
-	quest.021BF76EC24D5037.quest_desc: ["Ostrum vom Mars."]
-	quest.329096B9A1569A7C.title: "Calorite"
-	quest.329096B9A1569A7C.quest_subtitle: "Zeitalter VII: Raumfahrt"
-	quest.329096B9A1569A7C.quest_desc: ["Calorite von der Venus. Hitzeschutz einplanen."]
-	quest.8FF4B7DCDCC292CF.title: "Allthemodium"
-	quest.8FF4B7DCDCC292CF.quest_subtitle: "Zeitalter VIII: All the Mods"
-	quest.8FF4B7DCDCC292CF.quest_desc: ["Allthemodium liegt tief in der Mining-Dimension und in den Nether- und End-Varianten von ATM."]
+	quest.3F7F2B9F67982399.quest_desc: ["Ostrum vom Mars ergibt die Rakete der Stufe 3 für Venus und Merkur."]
+	quest.3F7F2B9F67982399.quest_subtitle: "Hauptpfad"
+	quest.3F7F2B9F67982399.title: "Mars und Ostrum"
+	quest.C5E71284C241F558.quest_desc: ["Mit der Rakete der Stufe 3 zur Venus. Calorite von dort ergibt die Rakete der Stufe 4."]
+	quest.C5E71284C241F558.quest_subtitle: "Hauptpfad"
+	quest.C5E71284C241F558.title: "Venus und Calorite"
+	quest.FDD0B3EE00DA9CCF.quest_desc: ["Finde ein Dorf der Lunarier. Sie handeln wie Dorfbewohner."]
+	quest.FDD0B3EE00DA9CCF.quest_subtitle: "Optional"
+	quest.FDD0B3EE00DA9CCF.title: "Mondbewohner"
+	quest.3D39C198BE0D5608.quest_desc: ["Der Eisplanet in einem anderen Sonnensystem. Nur die Rakete der Stufe 4 kommt so weit."]
+	quest.3D39C198BE0D5608.quest_subtitle: "Geheim"
+	quest.3D39C198BE0D5608.title: "Glacio"
+	quest.8FF4B7DCDCC292CF.quest_desc: ["Die ATM-Dimensionen: In der Mining-Dimension liegt Allthemodium, in The Other Vibranium, in The Beyond Unobtainium. Am Ende wartet der ATM-Stern."]
+	quest.8FF4B7DCDCC292CF.quest_subtitle: "Meilenstein"
+	quest.8FF4B7DCDCC292CF.title: "Zeitalter VIII: All the Mods"
+	quest.82FC8059BAE867DE.quest_desc: ["Allthemodium liegt tief in der Mining-Dimension. Nur mit Netherite-Werkzeug abbaubar."]
+	quest.82FC8059BAE867DE.quest_subtitle: "Hauptpfad"
+	quest.82FC8059BAE867DE.title: "Allthemodium"
+	quest.651EDF967ED742F1.quest_desc: ["Vibranium aus The Other."]
+	quest.651EDF967ED742F1.quest_subtitle: "Hauptpfad"
 	quest.651EDF967ED742F1.title: "Vibranium"
-	quest.651EDF967ED742F1.quest_subtitle: "Zeitalter VIII: All the Mods"
-	quest.651EDF967ED742F1.quest_desc: ["Vibranium aus dem Nether."]
+	quest.CD01DF3C88105C81.quest_desc: ["Unobtainium aus The Beyond."]
+	quest.CD01DF3C88105C81.quest_subtitle: "Hauptpfad"
 	quest.CD01DF3C88105C81.title: "Unobtainium"
-	quest.CD01DF3C88105C81.quest_subtitle: "Zeitalter VIII: All the Mods"
-	quest.CD01DF3C88105C81.quest_desc: ["Unobtainium aus dem End."]
-	quest.E0E212C49D9A22BA.title: "Der ATM-Stern"
-	quest.E0E212C49D9A22BA.quest_subtitle: "Zeitalter VIII: All the Mods"
+	quest.9F6F467E66DC6CC6.quest_desc: ["Der Wither und der Enderdrache gehören zum Endspiel. Netherstern und Drachenei stecken in vielen ATM-Rezepten."]
+	quest.9F6F467E66DC6CC6.quest_subtitle: "Hauptpfad"
+	quest.9F6F467E66DC6CC6.title: "Die großen Bosse"
 	quest.E0E212C49D9A22BA.quest_desc: ["Das Endziel von ATM10. Wer ihn baut, hat das Pack durchgespielt."]
-	quest.6C21C8077E05606C.title: "Nebenpfad: Ars Nouveau"
-	quest.6C21C8077E05606C.quest_subtitle: "Nebenpfad"
+	quest.E0E212C49D9A22BA.quest_subtitle: "Hauptpfad"
+	quest.E0E212C49D9A22BA.title: "Der ATM-Stern"
 	quest.6C21C8077E05606C.quest_desc: ["Magie läuft parallel zur Technik. Ars Nouveau ist ein guter Einstieg: Zauber selbst zusammenbauen."]
-	quest.701AD9CA6B101AEE.title: "Nebenpfad: Astral Sorcery"
-	quest.701AD9CA6B101AEE.quest_subtitle: "Nebenpfad"
+	quest.6C21C8077E05606C.quest_subtitle: "Nebenpfad: Magie"
+	quest.6C21C8077E05606C.title: "Ars Nouveau"
 	quest.701AD9CA6B101AEE.quest_desc: ["Sternenmagie, nur nachts unter freiem Himmel. Ein Klassiker aus SevTech."]
-	quest.0116F4C082F91360.title: "Nebenpfad: Occultism"
-	quest.0116F4C082F91360.quest_subtitle: "Nebenpfad"
+	quest.701AD9CA6B101AEE.quest_subtitle: "Nebenpfad: Magie"
+	quest.701AD9CA6B101AEE.title: "Astral Sorcery"
 	quest.0116F4C082F91360.quest_desc: ["Geister beschwören, die für dich arbeiten: Erz suchen, Gegenstände sortieren, Bäume fällen."]
-	quest.A512292692D02A86.title: "Nebenpfad: Küche"
-	quest.A512292692D02A86.quest_subtitle: "Nebenpfad"
-	quest.A512292692D02A86.quest_desc: ["Farmer's Delight bringt Kochtopf und viele Gerichte. Abwechslung beim Essen gibt mehr Herzen (Spice of Life)."]
+	quest.0116F4C082F91360.quest_subtitle: "Nebenpfad: Magie"
+	quest.0116F4C082F91360.title: "Occultism"
+	quest.D47B183098BEAFA7.quest_desc: ["Ein Portal aus Blumen um einen Teich, dann einen Diamanten hineinwerfen. SevTech-Spieler kennen den Weg."]
+	quest.D47B183098BEAFA7.quest_subtitle: "Nebenpfad: Entdecker"
+	quest.D47B183098BEAFA7.title: "Twilight Forest"
+	quest.C0DD00AA4C500CE6.quest_desc: ["Der erste Boss im Twilight Forest wartet im Naga-Hof."]
+	quest.C0DD00AA4C500CE6.quest_subtitle: "Nebenpfad: Entdecker"
+	quest.C0DD00AA4C500CE6.title: "Die Naga"
+	quest.D3FDA568DA1CB03D.quest_desc: ["Der Lich herrscht über seinen Turm. Erst nach ihm öffnen sich die weiteren Gebiete des Twilight Forest."]
+	quest.D3FDA568DA1CB03D.quest_subtitle: "Nebenpfad: Entdecker"
+	quest.D3FDA568DA1CB03D.title: "Der Lich"
+	quest.3F4C427E2C4BB673.quest_desc: ["Ein Rahmen aus Glowstone mit Wasser darin öffnet den Himmel."]
+	quest.3F4C427E2C4BB673.quest_subtitle: "Nebenpfad: Entdecker"
+	quest.3F4C427E2C4BB673.title: "Aether"
+	quest.3A004F2E37267013.quest_desc: ["Eine Welt unter der Welt, mit eigenen Erzen und Gefahren."]
+	quest.3A004F2E37267013.quest_subtitle: "Nebenpfad: Entdecker"
+	quest.3A004F2E37267013.title: "Undergarden"
+	quest.5CECC38016A5CED1.quest_desc: ["Folge einem Enderauge zur Festung und betritt das Ende."]
+	quest.5CECC38016A5CED1.quest_subtitle: "Nebenpfad: Entdecker"
+	quest.5CECC38016A5CED1.title: "Das Ende"
+	quest.A9C42CA1C0E7F842.quest_desc: ["Create Slice & Dice schneidet automatisch, Central Kitchen lässt Create-Maschinen kochen. Lohnt sich, sobald Create läuft."]
+	quest.A9C42CA1C0E7F842.quest_subtitle: "Nebenpfad: Küche"
 	quest.A9C42CA1C0E7F842.title: "Automatische Küche"
-	quest.A9C42CA1C0E7F842.quest_subtitle: "Nebenpfad"
-	quest.A9C42CA1C0E7F842.quest_desc: ["Create Slice & Dice schneidet automatisch, Central Kitchen lässt Create-Maschinen kochen."]
 }

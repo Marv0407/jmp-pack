@@ -1,0 +1,35 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "E472634D2806CB7E"
+	loot_size: 2
+	order_index: 904
+	rewards: [
+		{
+			id: "B885F8994A7E316B"
+			item: { count: 8, id: "mekanism:basic_control_circuit" }
+			weight: 8.0f
+		}
+		{
+			id: "11DCC354AE6ABEEA"
+			item: { count: 32, id: "create_new_age:copper_wire" }
+			weight: 8.0f
+		}
+		{
+			id: "09D154D081C47425"
+			item: { count: 16, id: "ae2:certus_quartz_crystal" }
+			weight: 6.0f
+		}
+		{
+			id: "DBCBC1FAC33248DC"
+			item: { count: 2, id: "mekanism:steel_casing" }
+			weight: 4.0f
+		}
+		{
+			id: "0D117617A4026FF0"
+			item: { count: 4, id: "ae2:cell_component_1k" }
+			weight: 4.0f
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "B7A6F9BBAF650112"
+	loot_size: 1
+	order_index: 906
+	rewards: [
+		{
+			id: "2E6C34603BACF1F2"
+			item: { count: 2, id: "create:mechanical_drill" }
+			weight: 1.0f
+		}
+		{
+			id: "028F86922B72837F"
+			item: { count: 2, id: "create:mechanical_saw" }
+			weight: 1.0f
+		}
+		{
+			id: "9DB4BF555021A1BD"
+			item: { count: 4, id: "create:mechanical_harvester" }
+			weight: 1.0f
+		}
+		{
+			id: "695E3D469F48E3BE"
+			item: { count: 2, id: "create:deployer" }
+			weight: 1.0f
+		}
+	]
+}

@@ -1,0 +1,40 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "9768BC6479489F71"
+	loot_size: 2
+	order_index: 902
+	rewards: [
+		{
+			id: "985B0076502B743E"
+			item: { count: 16, id: "create:brass_ingot" }
+			weight: 8.0f
+		}
+		{
+			id: "15F3C53E4E088507"
+			item: { count: 32, id: "create:fluid_pipe" }
+			weight: 8.0f
+		}
+		{
+			id: "A5F2366CF4FA7B99"
+			item: { count: 4, id: "create:fluid_tank" }
+			weight: 6.0f
+		}
+		{
+			id: "8046FA601EE6D6A4"
+			item: { count: 64, id: "create:track" }
+			weight: 8.0f
+		}
+		{
+			id: "AC6A3432ED023AB2"
+			item: { count: 8, id: "create:electron_tube" }
+			weight: 6.0f
+		}
+		{
+			id: "32BE7CD0D7A0CEA0"
+			item: { count: 8, id: "create:railway_casing" }
+			weight: 4.0f
+		}
+	]
+}

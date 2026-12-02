@@ -1,0 +1,35 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "3D946BAB0892F5BA"
+	loot_size: 2
+	order_index: 905
+	rewards: [
+		{
+			id: "3B0FD85DBE577D9B"
+			item: { count: 16, id: "ad_astra:steel_ingot" }
+			weight: 8.0f
+		}
+		{
+			id: "ED109A2B5C48A58F"
+			item: { count: 8, id: "ad_astra:desh_plate" }
+			weight: 6.0f
+		}
+		{
+			id: "72A8F3928866A2E4"
+			item: { count: 8, id: "ad_astra:cheese" }
+			weight: 4.0f
+		}
+		{
+			id: "AE6C76286879AD59"
+			item: { count: 2, id: "mekanism:ultimate_control_circuit" }
+			weight: 4.0f
+		}
+		{
+			id: "73E125CB3CB5BE25"
+			item: { count: 4, id: "numismatics:cog" }
+			weight: 4.0f
+		}
+	]
+}

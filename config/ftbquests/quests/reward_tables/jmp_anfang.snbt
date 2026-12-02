@@ -1,0 +1,40 @@
+{
+	icon: {
+		id: "ftbquests:lootcrate"
+	}
+	id: "2713BE3EA67E3918"
+	loot_size: 2
+	order_index: 900
+	rewards: [
+		{
+			id: "2D5D321600CE8412"
+			item: { count: 16, id: "minecraft:bread" }
+			weight: 10.0f
+		}
+		{
+			id: "2E445B0CD6D5391D"
+			item: { count: 32, id: "minecraft:torch" }
+			weight: 10.0f
+		}
+		{
+			id: "141075695C3714A9"
+			item: { count: 8, id: "minecraft:iron_ingot" }
+			weight: 8.0f
+		}
+		{
+			id: "9D774D557AE700E8"
+			item: { count: 12, id: "minecraft:cooked_beef" }
+			weight: 8.0f
+		}
+		{
+			id: "0000AC416245B0D8"
+			item: { count: 16, id: "minecraft:copper_ingot" }
+			weight: 6.0f
+		}
+		{
+			id: "AF97DADC372FC6DB"
+			item: { count: 1, id: "minecraft:saddle" }
+			weight: 2.0f
+		}
+	]
+}

@@ -565,7 +565,7 @@ hash = "bebff750f84a6c433a0dc2bfe4b44593deea13b68651f69363b3496704f9439a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/jmp_zeitalter.snbt"
-hash = "a82d47ae16b2f6368010c24f3376f7d0ad49e669e42f3ac9b3f4bc1a5c1f8374"
+hash = "940a6ebdd2b27660ccf8cc54abd1753abb6fa038a36775dd76a6378fa85f22a9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/justdirethings.snbt"
@@ -701,7 +701,7 @@ hash = "6bd501bab5da4a5e1e6fe453bccbc596312bd614fca062c742b9f9dc0ebf0ae2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "89e47d24564acd408b002c862297f3128f8616f85ef706f42d8e8d9fa9cdbc05"
+hash = "148d63e361498aad087cc3fbb5c0ec11ade1ae652546d05314d34cdbc6a50322"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
@@ -861,7 +861,7 @@ hash = "d6aa9f485503d0fb8571cebd1d0a4c4b5c8bbee59f2d5e7837b623056ddff1c7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/jmp_zeitalter.snbt"
-hash = "22fbbb120c3c9457e937188981bfe7c4451180145692a1f6832779c54331aee8"
+hash = "c55b716a344ec7c9cd6bc082ef1587b237f239164fff53b393f335b0f87cd9e3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/justdirethings.snbt"
@@ -989,7 +989,7 @@ hash = "45f6e2392554dee375c09f7941b4be99765cf2a931e317f920ab8be2d59fd85e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/reward_table.snbt"
-hash = "c11b5957a58c40077bf0d3d88a0618487d6406e8d63fee4cd2a59d045400eb82"
+hash = "6f957dbf8153c0fa14675cd42bac334079b906e028ce585d80089b8ae33d0b23"
 
 [[files]]
 file = "config/ftbquests/quests/lang/es_es/chapter.snbt"
@@ -4170,6 +4170,42 @@ hash = "89e6365036d9eb43ce5035cd4f6b24e156bdddd701d470fe6699d12b2dbb2a78"
 [[files]]
 file = "config/ftbquests/quests/reward_tables/industrial_foregoing_plastic_bag.snbt"
 hash = "2ab365ff46161096ee6f7567eee80fbc321436d0eede5961cec63292d4b39057"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_anfang.snbt"
+hash = "ec56989901ae39aa0c12a05202d86f2d4bf48c0c81f9da46c4c29c1d4b50da7d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_create.snbt"
+hash = "ba143c41d53a0739b7d4f087d075f10f4fdfad4d3b391713abb48734bf88f7a2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_dampf.snbt"
+hash = "1414cb4f2468bbdb77ce04368f43c74f67aee4b63cf9ff3e8404c1ac54e524cb"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_industrie.snbt"
+hash = "263bade34539fac6ebd92b81a4a54e7c3132a19c8f3955883fc474cbf8227ebd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_raum.snbt"
+hash = "eb51f3aa588329645f2bc697e307c56d91a033a51299aabce12d14f518ea2fda"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_strom.snbt"
+hash = "97dddb2ca40936f75510f6e5807464bcc8661249e975a658d474f98688cd4e41"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_wahl_create.snbt"
+hash = "aa08448a346f288c59ca9a6ec40cf577083a7ab70c905f86b000d41ae2bf5e2c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_wahl_raum.snbt"
+hash = "451b2fac42f45345eba010d040f9108d03f228be931791f7e464b877f1d6205e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/jmp_wahl_rucksack.snbt"
+hash = "fc96f7480968a872ba84e8da161f891cc6b91668a374b7caf6a2d2bbce118b7c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/legendary.snbt"
