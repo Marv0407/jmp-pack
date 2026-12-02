@@ -564,6 +564,10 @@ file = "config/ftbquests/quests/chapters/jmp_wirtschaft.snbt"
 hash = "bebff750f84a6c433a0dc2bfe4b44593deea13b68651f69363b3496704f9439a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/jmp_zeitalter.snbt"
+hash = "a82d47ae16b2f6368010c24f3376f7d0ad49e669e42f3ac9b3f4bc1a5c1f8374"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/justdirethings.snbt"
 hash = "7081055064122046acfbd1cfe75ca68a32d2d27a646cd335713aa901bea40a2b"
 
@@ -697,7 +701,7 @@ hash = "6bd501bab5da4a5e1e6fe453bccbc596312bd614fca062c742b9f9dc0ebf0ae2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "e4a5ff10ac36a2456a2af6858e26fc294ab0db21990f405c6d42e658735f048a"
+hash = "89e47d24564acd408b002c862297f3128f8616f85ef706f42d8e8d9fa9cdbc05"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
@@ -854,6 +858,10 @@ hash = "011b7273166c0ae7b9e249d4ff4c5583dee6a5b9a1aa5511ffc4102ceb937cdb"
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/jmp_wirtschaft.snbt"
 hash = "d6aa9f485503d0fb8571cebd1d0a4c4b5c8bbee59f2d5e7837b623056ddff1c7"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/jmp_zeitalter.snbt"
+hash = "22fbbb120c3c9457e937188981bfe7c4451180145692a1f6832779c54331aee8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/justdirethings.snbt"
