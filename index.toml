@@ -13280,6 +13280,10 @@ file = "kubejs/client_scripts/crashing_items.js"
 hash = "cbd351f5323b79d8cf3eb1e511cf475ecbf1adde8ebb148ec4f6b4ebed49d4ed"
 
 [[files]]
+file = "kubejs/client_scripts/jmp_tooltips.js"
+hash = "a3f3e63c2f1bf8f407d77d66940ad505a46bc19e2ff0acafab037716c7be6381"
+
+[[files]]
 file = "kubejs/client_scripts/ponder/fission_mek.js"
 hash = "a9b563726261630a1e5697cd159d43a191b6db4d92950441a0bc597daadfbbe4"
 
