@@ -16865,6 +16865,11 @@ hash = "4a5ea596148af390e53eaa5225a5569f15cda6ace0c51edf9c6b175cf6030322"
 metafile = true
 
 [[files]]
+file = "mods/jmp-hud.pw.toml"
+hash = "ba6ff0f17d5994ce10bb21076537194dabe9b52d4a1d8c5a3850ffeec329829a"
+metafile = true
+
+[[files]]
 file = "mods/jmp-instrumente.pw.toml"
 hash = "9c2f1fd55cdb70a9f1b5d832c0edb262210eff12fa2000c89f3b1ff4c2585980"
 metafile = true

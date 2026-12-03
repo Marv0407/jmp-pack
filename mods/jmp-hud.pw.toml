@@ -1,0 +1,8 @@
+name = "JMP HUD"
+filename = "jmp_hud-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Marv0407/jmp-hud/releases/download/v1.0.0/jmp_hud-1.0.0.jar"
+hash-format = "sha512"
+hash = "b85bdba44c648be5a98f0b799a986b56691e2ccd07ab0764b4bd4fd408442398faea4a36d141ea170ba955c0b30a7f1d5b51a10bbef7ecd3c01ae701f4f358ae"
