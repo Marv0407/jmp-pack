@@ -16111,7 +16111,7 @@ metafile = true
 
 [[files]]
 file = "mods/compact-machines.pw.toml"
-hash = "a1673aee93d354f1e45ff9f0594e24a2440b1daa9a88039707c4a89eca94d420"
+hash = "657ad0933bcbeb217e7acc1aec0a40fcd50b4fbe15116bd2f7fad580a9366bdb"
 metafile = true
 
 [[files]]
@@ -17866,7 +17866,7 @@ metafile = true
 
 [[files]]
 file = "mods/structory-towers.pw.toml"
-hash = "0f4f506b1171a3a7d7b73150721075f5b1bc703c043fa539bcdd72c93e665b94"
+hash = "fc3ee24e7dcefdf184e6cfb1382b9d49cd5302fdc634ac6cd5e7d94730f98a8d"
 metafile = true
 
 [[files]]
