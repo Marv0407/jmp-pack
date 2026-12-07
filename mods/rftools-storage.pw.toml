@@ -1,13 +1,13 @@
 name = "RFTools Storage"
-filename = "rftoolsstorage-1.21-6.0.5.jar"
+filename = "rftoolsstorage-1.21-6.0.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "90334692c4f7efb1c17b5492bf00421100222b80"
+hash = "2056faf3075e61ba68a003b609dd7259a5966f04"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8256218
+file-id = 9753919
 project-id = 350006

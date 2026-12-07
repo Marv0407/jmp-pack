@@ -1,13 +1,13 @@
 name = "RFTools Power"
-filename = "rftoolspower-1.21-7.0.6.jar"
+filename = "rftoolspower-1.21-7.0.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d32e54b4ee0e3fe176dd720772a8a5e20036147e"
+hash = "cb5f2c4d9ddbfae09d62b860bcba789a264cd5a5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8256213
+file-id = 9769023
 project-id = 290209

@@ -1,13 +1,13 @@
 name = "Theurgy"
-filename = "theurgy-1.21.1-neoforge-1.79.0.jar"
+filename = "theurgy-1.21.1-neoforge-1.80.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a4e4707a5396b15d1d51eaf44fb4765114adfb26"
+hash = "87a2a29b152ddc75917eb691b6551a6b3a6af58e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9530580
+file-id = 10062765
 project-id = 430636

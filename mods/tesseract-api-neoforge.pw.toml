@@ -1,13 +1,13 @@
 name = "Tesseract API (NeoForge)"
-filename = "tesseract-api-neoforge-1.12.20-1.21.1.jar"
+filename = "tesseract-api-neoforge-1.12.24-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "25ed2de62a32c7fba35701663f2c169ed368f942"
+hash = "11d7b7213b14b3e752b4c28dfa57e297989f5e96"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9402002
+file-id = 10052771
 project-id = 1067672
