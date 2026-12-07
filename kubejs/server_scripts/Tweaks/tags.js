@@ -552,7 +552,7 @@ ServerEvents.tags('block', allthemods => {
 
 ServerEvents.tags('worldgen/biome', allthemods => {
   // JustDireThings
-  allthemods.add('justdirethings:unstable_portal_fluid_viable', ["nullscape:crystal_peaks", "nullscape:shadowlands", "nullscape:void_barrens"]);
+  allthemods.add('justdirethings:unstable_portal_fluid_viable', ["the_beyond:attracta_expanse", "the_beyond:chestral_hollows", "the_beyond:fumarole_uplands", "the_beyond:lustrous_echoes", "the_beyond:peer_lands", "the_beyond:the_paths"]); // JMP: vorher Nullscape-Biome, Nullscape durch The Beyond ersetzt
   allthemods.add("c:mushroom",["#c:is_mushroom"])
 });
 
