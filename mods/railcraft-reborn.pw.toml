@@ -1,13 +1,13 @@
 name = "Railcraft Reborn"
-filename = "railcraft-reborn-1.21.1-1.2.18.jar"
+filename = "railcraft-reborn-1.21.1-1.2.17.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6b797125182dcc1a781667a98b381dec139f73a4"
+hash = "16ab615044f77dfda29c91395b89a91fe9489c9c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9735848
+file-id = 9508840
 project-id = 901491

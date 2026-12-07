@@ -1,13 +1,13 @@
 name = "Deimos Lib"
-filename = "deimos-1.21.1-neoforge-2.9.jar"
+filename = "deimos-1.21.1-neoforge-2.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f66d1056e4ae841e58a9e2a8c439f4d4aaeed18c"
+hash = "94be9c3177d47bf03c80160938f09d511bf85195"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10042919
+file-id = 9377168
 project-id = 1158094

@@ -1,13 +1,13 @@
 name = "Integrated Scripting"
-filename = "integratedscripting-1.21.1-neoforge-1.1.1.jar"
+filename = "integratedscripting-1.21.1-neoforge-1.1.0-736.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9a550e4ed6d5d43dea5da6461932814d91339a10"
+hash = "1d3bbfa5165b800aa9f9ed5f67e781f974bdd5ad"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9626997
+file-id = 9611263
 project-id = 889785

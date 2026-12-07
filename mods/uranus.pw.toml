@@ -1,7 +1,6 @@
 name = "Uranus"
 filename = "uranus-2.4.1-bugfix-1.21.1-neoforge.jar"
 side = "both"
-pin = true
 
 [download]
 hash-format = "sha1"

@@ -1,7 +1,6 @@
 name = "The Bumblezone (NeoForge/Forge)"
 filename = "the_bumblezone-7.17.3+1.21.1-neoforge.jar"
 side = "both"
-pin = true
 
 [download]
 hash-format = "sha1"
