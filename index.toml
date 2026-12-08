@@ -113,7 +113,7 @@ hash = "d73589c763bf76634a796a80a71a315e00e18366211c402f857f1374cab27faf"
 
 [[files]]
 file = "config/alltheleaks.json"
-hash = "0c336e61ff39c794c952fe96079940d8440543b7aff28d9a8d8a7db7b9e2d073"
+hash = "8be29dd61662bffd691a84df6397359af71def4c5b34ea4149523db557a9a957"
 
 [[files]]
 file = "config/allthetweaks-common.toml"
