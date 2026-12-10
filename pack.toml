@@ -1,13 +1,13 @@
 name = "All the Mods 10"
 author = "ATMTeam"
-version = "8.6"
+version = "8.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "85c1e2c9eb49e7656fb54b16aa1a0d06133b4e7adebddf4075dd4392cd78e264"
+hash = "88d7e612abb29893278810dadb0c4b2058e5fd5b631c419dc4f647572dbe6583"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.266"
+neoforge = "21.1.268"

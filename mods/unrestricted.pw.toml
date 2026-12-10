@@ -1,0 +1,13 @@
+name = "Unrestricted"
+filename = "unrestricted-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "009ab5b98c419401f332423735542838328e0b09"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9670420
+project-id = 1812311

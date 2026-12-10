@@ -1,0 +1,8 @@
+name = "JMP Questfix"
+filename = "jmp_questfix-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://marv0407.github.io/jmp-pack/files/jmp_questfix-1.0.0.jar"
+hash-format = "sha256"
+hash = "9ab1470ded03d9be015c4a223d080ce01235c94b5510ae408e228309ccf0c7b9"

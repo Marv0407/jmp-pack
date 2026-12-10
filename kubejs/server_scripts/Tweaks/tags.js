@@ -25,6 +25,9 @@ ServerEvents.tags('block', allthemods => {
     ['@ae2', '@advancedae', '@extendedae', '@megacells', '@appflux', '@appmek']
   )
 
+  // EnviroTech
+  allthemods.add('c:tick_acceleration_disallowed', '@envirotech')
+
   // Just Dire Things
   allthemods.add('justdirethings:lawnmowerable', '#c:grass')
   allthemods.add('justdirethings:tick_speed_deny', '@industrialforegoingsouls')
@@ -196,7 +199,13 @@ ServerEvents.tags('entity_type', allthemods => {
     "the_bumblezone:bee_queen"
   ])
   
-  allthemods.add('ars_nouveau:jar_blacklist', "the_bumblezone:bee_queen")
+  // Prevent dragon capture hangs (ATM-10#4575).
+  allthemods.add('ars_nouveau:jar_blacklist', [
+    "the_bumblezone:bee_queen",
+    "iceandfire:fire_dragon",
+    "iceandfire:ice_dragon",
+    "iceandfire:lightning_dragon"
+  ])
   allthemods.add('apothic_spawners:blacklisted_from_spawners', '#allthemods:jank_blacklist')
   allthemods.add('enderio:soul_vial_blacklist', '#allthemods:jank_blacklist')
   allthemods.add('industrialforegoing:mob_duplicator_blacklist', '#allthemods:jank_blacklist')
