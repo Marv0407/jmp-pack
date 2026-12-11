@@ -16388,7 +16388,7 @@ metafile = true
 
 [[files]]
 file = "mods/buildprint.pw.toml"
-hash = "307451e6e0a46c5b0bdcaed9909389f4e76e9e7590de16124d29ece637f51e64"
+hash = "e6e3c8a0c308c4bdd3ad2c21714664c9baaba45309ffbd0a3ba9cefee1d8dd62"
 metafile = true
 
 [[files]]
